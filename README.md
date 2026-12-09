@@ -1,5 +1,5 @@
 # KronoX Calender
-A fast, modern, self-hostable kiosk and live timetable for Högskolan Väst (HV), that replaces the legacy KronoX interface with live schedule feed for today and the upcomming day. It is designed for 16:9 Screens only and built using Start TypeScript, React and Tailwind CSS. Note that this project is not affiliated nor endorsed by Högskolan Väst nor KronoX.
+A fast, modern, self-hostable kiosk and live timetable for Högskolan Väst (HV), that replaces the legacy KronoX interface with live schedule feed for today and the upcomming day. NOTE This is currently designed for 16:9 Screens only, and built using Start TypeScript, React, Tailwind CSS and assistance from MCP Agent Lovable.dev. Note that this project is not affiliated nor endorsed by Högskolan Väst nor KronoX.
 I am not responsible for any damage, everything executed is fully your own responsibility.
 
 ## Features
