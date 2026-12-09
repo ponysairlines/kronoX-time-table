@@ -45,3 +45,9 @@ HINT: you can also open http://your-device-ip-address:8080 and install it as a w
 10. If your ISP does not support making custom dns queries or forwards it upstream you can use a proxy such as
 11. NGNIX Proxy Manger or the Naitive NGNIX / any other proxies of your liking. Then in PI-hole or DHCP/Router just forward all traffic to the proxy-server and make the URI re-direct here, make sure web-socket support is enabled and any ACL (access control lists) are approriatly configured if you have such on your network.
 
+
+
+*Built with assistance from [Lovable](https://lovable.dev).*
+
+MIT License
+Copyright (c) 2026 ponysairlines
