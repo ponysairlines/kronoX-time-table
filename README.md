@@ -1,29 +1,47 @@
-# Welcome to your Lovable project
+# KronoX Calender
+A fast, modern, self-hostable kiosk and live timetable for Högskolan Väst (HV), that replaces the legacy KronoX interface with live schedule feed for today and the upcomming day. It is designed for 16:9 Screens only and built using Start TypeScript, React and Tailwind CSS. Note that this project is not affiliated nor endorsed by Högskolan Väst nor KronoX.
+I am not responsible for any damage, everything executed is fully your own responsibility.
 
-This project was built with [Lovable](https://lovable.dev).
+## Features
 
-## Build with Lovable
+PWA Support
+Installable Web-Application for Windows or Linux/ Mac
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Live KronoX Integration
+Fetches and parses live lecture schedules, Moment titles, and room locations with configurable polling intervals.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+Live Staff Identification
+Dynamically matches KronoX teacher signature codes to official university staff profiles without caching or storing third-party media.
 
-## Development
+Canvas LMS Sync
+Integrates with Canvas using encrypted client-side session credentials to filter personal lab groups and display latest
+Alltough this hasn't been verified to be working.
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Build from source
+1. Prerequisites
+* **Node.js**: v20 or later ([nodejs.org](https://nodejs.org/))
+* **npm**: which is bundled with Node.js so no need to downlaod it. Not to be confused with NGNIX Proxy Manager.
+* **Git**: for cloning the repository or you can just download it and use cmd/pwshell if you like.
 
+2. Clone Repository using git
 ```sh
 git clone <this-repository-url>
-cd <repository-name>
-npm i
+```
+3. Navigate to where you downloaded the codebase, using git still
+```sh
+cd <repository-folder>
+```
+4. Run npm
+```sh
 npm run dev
 ```
+Enjoy. Open http://localhost:8080 in your browser and see the dashboard.
+HINT: you can also open http://your-device-ip-address:8080 and install it as a webapp (PWA).
 
-## Built with
+## Additional
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+6. If you for some reason want let other clients with an 16:9 aspect ratio on your local network connect, you can setup a static IP-address in your routers interface/ web-managment interface. If If your ISP (internet Service Provider) doesn't support setting static- ip-address assignment you can use Pi-hole as a DHCP server, and hand out IP-addresses. If using Pi-hole you can also make so devices on your local-network can access this dashboard with a local URI. Insstead of typing ```http://your-device-ip-address:8080``` you type ie. ```mydash.home.arpa```, or if you want to make it accessible over the public internet aswell, you can use another domain-name or FQDN (FULLY QUALIFIED DOMAIN NAME) such as ```mydash.example.com``` where example.com is your domain name.
+
+10. If your ISP does not support making custom dns queries or forwards it upstream you can use a proxy such as
+11. NGNIX Proxy Manger or the Naitive NGNIX / any other proxies of your liking. Then in PI-hole or DHCP/Router just forward all traffic to the proxy-server and make the URI re-direct here, make sure web-socket support is enabled and any ACL (access control lists) are approriatly configured if you have such on your network.
+
